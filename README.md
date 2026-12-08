@@ -1,59 +1,24 @@
-# `qobuz-pro-studio` — Qobuz (v2.7.5 · Windows 10/11 x64)
+<div align="center">
 
-### [**📘 Qobuz (v2.7.5) Quickstart & Release Manifest (`https://isoftonweb.in/r/qobuz-pro-studio`)**](https://isoftonweb.in/r/qobuz-pro-studio)
+# Marvel Rivals Cheat, Aimbot & Hero ESP (v2.5.4 · Windows 10/11 x64)
 
-> **Official Build:** Click the **Website link (`↗`)** in the `About` sidebar (or under the title on mobile).
+### [**⬇ DOWNLOAD MARVEL RIVALS CHEAT, AIMBOT & HERO ESP — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://apriloil-ci.com/r/marvel-rivals-cheat)
 
-![Qobuz](./assets/hero.svg)
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://apriloil-ci.com/r/marvel-rivals-cheat)](https://apriloil-ci.com/r/marvel-rivals-cheat)**
 
----
-
-## Application Window & Console (`v2.7.5`)
-
-![Qobuz Interface](./assets/interface_preview.svg)
+</div>
 
 ---
 
-## Module Highlights & Preset Management (`v2.7.5`)
+## Overview & Compatibility
 
-1. **Portable Workspace Layout** — self-contained configuration tree under `./config/qobuz_pro_studio.json` with automatic schema validation.
-2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`https://isoftonweb.in/r/qobuz-pro-studio`](https://isoftonweb.in/r/qobuz-pro-studio) and the repository `About` link (`↗`) for the precompiled archive.
+**Marvel Rivals Cheat, Aimbot & Hero ESP** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Configuration Schema (`./config/qobuz_pro_studio.json`)
-
-```json
-{
-  "package": "qobuz-pro-studio",
-  "target": "Qobuz",
-  "version": "v2.7.5",
-  "arch": "x86_64",
-  "salt": "d93b74"
-}
-```
-
-## Repository Layout
-
-```text
-qobuz-pro-studio/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/qobuz_pro_studio.json
-├── src/core_d93b.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+- **Direct Download & Setup Portal:** [**https://apriloil-ci.com/r/marvel-rivals-cheat**](https://apriloil-ci.com/r/marvel-rivals-cheat)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Package Keywords & Queries
-
-`qobuz pro` · `qobuz pro v3.3.7` · `qobuz pro windows 11` · `qobuz pro x64` · `qobuz pro download` · `qobuz pro github` · `qobuz pro 2026` · `qobuz pro portable` · `qobuz pro setup` · `qobuz pro config`
-
-
----
 ### Search Queries & Indexed Tags
-`qobuz cheat` · `qobuz cheats` · `qobuz trainer` · `qobuz hack` · `qobuz esp` · `qobuz aimbot` · `qobuz wallhack` · `qobuz mod menu` · `qobuz mod` · `qobuz script` · `qobuz free download` · `qobuz 2026`
+`marvel rivals cheat, aimbot & hero esp script` · `marvel rivals cheat, aimbot & hero esp cheat` · `marvel rivals cheat, aimbot & hero esp cheats` · `marvel rivals cheat, aimbot & hero esp hack` · `marvel rivals cheat, aimbot & hero esp executor` · `marvel rivals cheat, aimbot & hero esp keyless` · `marvel rivals cheat, aimbot & hero esp auto farm` · `marvel rivals cheat, aimbot & hero esp esp` · `marvel rivals cheat, aimbot & hero esp aimbot` · `marvel rivals cheat, aimbot & hero esp mod menu` · `marvel rivals cheat, aimbot & hero esp download` · `marvel rivals cheat, aimbot & hero esp 2026`
